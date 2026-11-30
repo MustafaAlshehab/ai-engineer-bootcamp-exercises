@@ -5,6 +5,7 @@ Run it from the top folder of the repository:
 """
 
 from practice_api import ask
+from time import sleep
 
 QUESTIONS = [
     "What is a token?",
@@ -13,11 +14,11 @@ QUESTIONS = [
     "What is a system prompt?",
     "What is a stack trace?",
 ]
-
 for question in QUESTIONS:
+    # sleep(2)
     print(f"\nQ: {question}")
     try:
         answer = ask(question)
         print(f"A: {answer}")
-    except Exception:
-        print("Something went wrong.")
+    except Exception as e:
+        print(f"Something went wrong: {e}")

@@ -1,6 +1,6 @@
 # App B prediction sheet: Sage
 
-Name:
+Name: Sage
 
 **Predict before you run, so the run can prove you wrong.** A wrong prediction is a good result on this sheet, as long as you find the line you misread.
 
@@ -31,7 +31,7 @@ A wrong prediction with the line named (3 points) beats a lucky guess (2 points)
 
 You start the app and press Enter without typing anything. What appears on the screen? Is anything sent to the model?
 
-- My prediction:
+- My prediction: it would be caught, user will be prompted again.
 - How to check: Run `python main.py`. Press Enter with nothing typed. Then type `quit`.
 - What happened:
 - The line that explains it (file and line number):
@@ -49,16 +49,17 @@ You send eight messages in one chat. On the eighth, how many messages in total d
 
 What file does the app create? What is inside it? At what moment is it written? Is anything written when you quit?
 
-- My prediction:
+- My prediction: sessions, saves after each response.
+
 - How to check: Run the app and type `quit` straight away. Look in the `app_b` folder: is there anything new? Run it again, send one message, and look again. Open the new file. Type `quit` and see whether the file changed.
-- What happened:
-- The line that explains it (file and line number):
+- What happened: nothing happens when you quit
+- The line that explains it (file and line number): main.py line 29
 
 ## 4. Where the personality comes from
 
 Sage sounds encouraging. Which file and line would you change to make Sage sarcastic? Which lines of code turn that setting into the instructions the model receives?
 
-- My prediction:
+- My prediction: settings.josn persona['role'], persona['tone'] it's being built in line 18 in model.py file. then that all being fed as a system message in line 33 of model.py
 - How to check: Make your change, save the file, run the app, and send a message. Then put the file back the way it was (Ctrl+Z, or Cmd+Z on a Mac) and save.
 - What happened:
 - The line that explains it (file and line number):
@@ -67,7 +68,7 @@ Sage sounds encouraging. Which file and line would you change to make Sage sarca
 
 In `settings.json`, line 16, change `"temperature"` to `"temperatur"`. The setting the code looks for is now missing. You run the app and send a message. What happens?
 
-- My prediction:
+- My prediction: it would use the default .7 as that key doesn't exist. 
 - How to check: Make the change, save, run the app, and send a message. Then undo the change and save.
 - What happened:
 - The line that explains it (file and line number):
@@ -76,7 +77,7 @@ In `settings.json`, line 16, change `"temperature"` to `"temperatur"`. The setti
 
 In `settings.json`, line 6, change `"tone"` to `"tonee"`. You run the app and send a message. What happens? Is it the same as question 5?
 
-- My prediction:
+- My prediction: actually we are masking the error here.
 - How to check: Make the change, save, run the app, and send two messages. Type `quit`. Then undo the change and save.
 - What happened:
 - The line that explains it (file and line number):

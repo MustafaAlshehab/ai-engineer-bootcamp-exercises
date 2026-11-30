@@ -20,6 +20,7 @@ if "messages" not in st.session_state:
     st.session_state.messages = []
     st.session_state.conversation_id = new_conversation_id()
 
+# put the messages in the chat as conversation history
 for message in st.session_state.messages:
     st.chat_message(message["role"]).write(message["content"])
 

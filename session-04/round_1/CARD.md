@@ -21,12 +21,12 @@ python session-04/round_1/check.py
 
 ## My notes
 
-- The error type (the first word of the last line):
-- The message (the rest of the last line):
-- The last line of the trace that is in my own file (file name and line number):
-- The assistant's diagnosis, in one sentence:
-- Which words in the error message does that diagnosis explain?
-- Did the assistant finish the job, or send me to check something?
+- The error type (the first word of the last line): Value error
+- The message (the rest of the last line): line 23
+- The last line of the trace that is in my own file (file name and line number): study_report.py line 23
+- The assistant's diagnosis, in one sentence: TIME_FORMAT did not include seconds
+- Which words in the error message does that diagnosis explain? last line, and the line having where the error is in the function
+- Did the assistant finish the job, or send me to check something? yes
 
 ## Hints
 

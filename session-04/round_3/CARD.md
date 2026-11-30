@@ -18,11 +18,11 @@ python session-04/round_3/deploy_check.py
 
 ## My notes
 
-- The error type and message on the clean machine:
-- Why the app works in my Codespace:
-- What I changed, and in which file:
-- The two environments in this round are:
-- Did the assistant finish the job, or send me to check something?
+- The error type and message on the clean machine: module/dep missing
+- Why the app works in my Codespace: stage_gauntlet.py installed it quietly
+- What I changed, and in which file: added tabulate in requirements.txt
+- The two environments in this round are: 2 requirements.txt instead of only one at mian dir
+- Did the assistant finish the job, or send me to check something? didn't try
 
 ## Hints
 

@@ -27,12 +27,12 @@ python session-04/round_4/check.py
 
 ## My notes
 
-- In part 1, what did I paste, and what did the assistant ask me for?
-- The log line that named the cause (copy it here):
-- The status code in it, and what it means:
-- What I changed to fix it:
+- In part 1, what did I paste, and what did the assistant ask me for?  didn't use
+- The log line that named the cause (copy it here): line 23
+- The status code in it, and what it means: 429 Rate limit exceeded
+- What I changed to fix it: printing the exception error msg. removing the exception would crash the app which is not a clean fix. 
 - One thing that must never appear in a log line:
-- Did the assistant finish the job, or send me to check something?
+- Did the assistant finish the job, or send me to check something? N/A
 
 ## Hints
 

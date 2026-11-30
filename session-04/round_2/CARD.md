@@ -18,11 +18,11 @@ python session-04/round_2/check.py
 
 ## My notes
 
-- What kind of problem is this, going by the last line of the error?
-- What did my assistant tell me to do? Did that fix it?
-- What was really wrong, in one sentence:
-- The command that showed me:
-- Did the assistant finish the job, or send me to check something?
+- What kind of problem is this, going by the last line of the error? auth error
+- What did my assistant tell me to do? Did that fix it? didn't use
+- What was really wrong, in one sentence: env file in that dir contains bad api key
+- The command that showed me: auth error
+- Did the assistant finish the job, or send me to check something? N/A
 
 ## Hints
 
