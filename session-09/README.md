@@ -49,8 +49,10 @@ To change how many chunks the search returns for each question:
 
 ## The files
 
-- `chunks.json` holds the three sample documents, already cleaned and cut
-  into chunks. Each chunk records its file and its page.
+- `chunks.json` holds the three sample documents, cut every 500 characters.
+  This is how the Project 2 starter cuts them before you improve it, so
+  many chunks start or end in the middle of a sentence. Each chunk records
+  its file and its page.
 - `questions.csv` holds 18 test questions. The `sources` column says where
   each answer is found, as a file and a page. Three questions have no
   sources, because the documents can't answer them.

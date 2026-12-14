@@ -23,8 +23,9 @@ Options you can add at the end:
   --only parking-permit-regulations.pdf   search one document only
   --full                                  print each chunk's whole text
 
-The chunks are in chunks.json: the three sample documents, already cleaned
-and cut into chunks. The first meaning or hybrid search downloads the
+The chunks are in chunks.json: the three sample documents, cut every 500
+characters, the way the Project 2 starter cuts them before you improve it.
+The first meaning or hybrid search downloads the
 embedding model and embeds every chunk, which takes a minute or two. The
 embeddings are saved in vectors.npz, so later searches start right away.
 """
